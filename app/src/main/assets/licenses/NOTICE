@@ -1,0 +1,12 @@
+b2.opendvrip third-party notices
+
+Kotlin standard library 2.2.21
+Copyright JetBrains s.r.o. and Kotlin contributors
+https://github.com/JetBrains/kotlin
+
+Gson 2.11.0
+Copyright Google Inc. and Gson contributors
+https://github.com/google/gson
+
+Both libraries are distributed under the Apache License, Version 2.0.
+See APACHE-2.0.txt in this directory for the license terms.
